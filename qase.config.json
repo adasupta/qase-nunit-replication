@@ -1,0 +1,3 @@
+{ "mode": "testops", "debug": true, "logging": { "console": true },
+  "testops": { "project": "<project_code>" },
+  "run": { "title": "Repro" } }
