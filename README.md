@@ -1,6 +1,6 @@
 # Qase.NUnit.Reporter not loaded with NUnit3TestAdapter 6.x
 
-Intercom 215477147304747. Minimal repro: .NET 10, NUnit 5.0.0, Qase.NUnit.Reporter 2.0.0, mode `report` (local only, nothing is sent to Qase).
+Minimal repro: .NET 10, NUnit 5.0.0, Qase.NUnit.Reporter 2.0.0, mode `report` (local only, nothing is sent to Qase).
 
 ## Run
 
