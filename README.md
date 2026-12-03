@@ -29,9 +29,3 @@ Run `rm -rf obj bin` between runs that change `AdapterVersion`.
 ## Cause
 
 NUnit3TestAdapter 6.x embeds NUnit engine 3.21+. Its `ExtensionManager.FindExtensionAssemblies(Assembly)` no longer scans the engine's own directory for `.addins` files; it only searches `NUnit.Extension.*/**/tools/` directories, walking up from the engine's directory. The adapter does not call `FindExtensionAssemblies(string)`, so `Qase.NUnit.Reporter.addins` in the output folder is ignored.
-
-## Proposed fix
-
-Ship `NUnit.Extension.Qase/tools/Qase.NUnit.Reporter.addins` containing `../../Qase.NUnit.Reporter.dll` through `build/Qase.NUnit.Reporter.props`, and keep the existing `.addins` for older adapters. Linux and Windows are not tested yet.
-
-`trace.runsettings` turns on NUnit's internal trace (`--settings trace.runsettings`).
