@@ -1,0 +1,31 @@
+.gitignore
+  s_ee31b1dc641a60::t_386fa9b0ac5c94 1-6
+NUnit.Extension.Qase/tools/Qase.NUnit.Reporter.addins
+  s_ee31b1dc641a60::t_a7d24476d5229e 1
+README.md
+  s_ee31b1dc641a60::t_635f10a8de00a4 1-37
+Repro.csproj
+  s_ee31b1dc641a60::t_6e959234eb0f47 1-22
+Tests.cs
+  s_ee31b1dc641a60::t_8daa881f167383 1-5
+trace.runsettings
+  s_ee31b1dc641a60::t_5f8748b0de050f 1
+qase.config.json
+  s_ee31b1dc641a60::t_58ba6f73d49d62 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d8b79e03011e4a0ef04d77579bf7365d2292e564",
+  "prompts": {},
+  "sessions": {
+    "s_ee31b1dc641a60": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "732b2bdb-6a5f-4a74-bf8b-31b28d72abfa",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ankita Dasgupta <adasgupta@qase.io>"
+    }
+  }
+}
